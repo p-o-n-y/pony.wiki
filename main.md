@@ -1,8 +1,9 @@
 Стандартный вид функции main():
 
+``int main()``
 
-int main()
-{
+``{``
+
 	if ((
 		pony_add_plugin(плагин1)
 		&& pony_add_plugin(плагин2)
@@ -16,4 +17,4 @@ int main()
 		}
 	}
 	return 0;
-}
+``}``
