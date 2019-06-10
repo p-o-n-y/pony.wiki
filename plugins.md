@@ -1,7 +1,7 @@
 void plugin(void)
 {
 
-        //список используемых переменных;
+    //список используемых переменных;
 
     if (pony.bus.mode > 0)
 
@@ -11,15 +11,13 @@ void plugin(void)
 
     else if (pony.bus.mode == 0)
 
-        {
+    {
 
-        }
+    }
 
-	else
+    else
 
-	{
-		fclose(fpimu);
+    {
 
-		free(fileName);
-	}
+    }
 }
