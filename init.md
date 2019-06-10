@@ -28,6 +28,22 @@ char pony_init(char* cfg)
 Инициализация части pony состоит из двух частей: независящей от архитектуры pony и зависящей
 
 
+Шаблон обязательной части:
+
+
+
+	if (pony_locatecfggroup("название группы:", ссылка на подстроку конфигурации, длина подстроки конфигурации, &groupptr, &grouplen))
+	{
+		if ((подструктура на pony = (название типа структуры*)calloc(sizeof(название типа структуры), 1)) == NULL)
+		{
+			return 0; // прерывает imu в случае неудачи.
+		}
+		подструктура на pony->cfg = groupptr;
+		подструктура на pony->cfglength = grouplen;
+        }
+
+Пример:
+
 	if (pony_locatecfggroup("imu:", pony.cfg, pony.cfglength, &groupptr, &grouplen))
 	{
 		if ((pony.bus.imu = (pony_imu*)calloc(sizeof(pony_imu), 1)) == NULL)
@@ -36,4 +52,4 @@ char pony_init(char* cfg)
 		}
 		pony.bus.imu->cfg = groupptr;
 		pony.bus.imu->cfglength = grouplen;
-}
+        }
