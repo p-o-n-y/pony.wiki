@@ -53,3 +53,6 @@ char pony_init(char* cfg)
 		pony.bus.imu->cfg = groupptr;
 		pony.bus.imu->cfglength = grouplen;
         }
+
+После строки ``подструктура на pony->cfglength = grouplen;`` пишется часть, зависящая от структуры pony.
+
