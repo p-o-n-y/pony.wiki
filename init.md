@@ -15,12 +15,25 @@ char pony_init(char* cfg)
 	pony.cfg[pony.cfglength] = '\0';
 
 
-	pony_locatecfggroup("", pony.cfg, pony.cfglength, &pony.bus.cfg, &pony.bus.cfglength); // 
-
-        // 
+	pony_locatecfggroup("", pony.cfg, pony.cfglength, &pony.bus.cfg, &pony.bus.cfglength); // выделяет общую часть конфигурации.
+ 
+        // инициализация подключаемых частей pony
 
 
 	pony.exitplnum = -1;
 
 	return 1; // ïîêà åäèíèöà - óñïåøíîå çàâåðøåíèå
+}
+
+Инициализация части pony состоит из двух частей: независящей от архитектуры pony и зависящей
+
+
+	if (pony_locatecfggroup("imu:", pony.cfg, pony.cfglength, &groupptr, &grouplen))
+	{
+		if ((pony.bus.imu = (pony_imu*)calloc(sizeof(pony_imu), 1)) == NULL)
+		{
+			return 0;
+		}
+		pony.bus.imu->cfg = groupptr;
+		pony.bus.imu->cfglength = grouplen;
 }
