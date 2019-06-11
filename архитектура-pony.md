@@ -97,15 +97,15 @@ typedef struct
 
 typedef struct                 
 {
-	double val;                // значение
+	double val;                // значение измерения
 	unsigned char count;       // счетчик для проверки изменения данных
-	unsigned char valid;       // валидность
+	unsigned char valid;       // валидность данных
 } pony_data;
 
 typedef struct                
 {
-	double *val;               // значение
+	double *val;               // значения измерений
 	int count;                 // счетчик для проверки изменения данных
-	char valid;                // валидность
+	char valid;                // валидность данных
 	int arrsize;               // размер массива
 } pony_dataArray;
