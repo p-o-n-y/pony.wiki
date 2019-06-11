@@ -2,6 +2,7 @@ pony_struct - структура, имеющая один глобальный �
 
 typedef struct
 {
+
 	pony_bus bus;             //шина данных
 
 	void(**plugins)(void);    //указатель на массив указателей на плагины
