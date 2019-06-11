@@ -7,6 +7,7 @@ void pony_free()
 	// освобождение памяти на шине данных, лежащей в pony
 
 	free(pony.cfg);
+
 	free(pony.plugins);
 
 }
@@ -37,17 +38,29 @@ if (указатель на первую часть != NULL)
 if (pony.bus.gnss != NULL)
 	{
 		if (pony.bus.gnss->gps != NULL)
+
 		{
+
 			if (pony.bus.gnss->gps->sat != NULL)
+
 			{
+
 				for (i = 0; i < pony.bus.gnss->gps->max_sat_num; i++)
+
 					if (pony.bus.gnss->gps->sat[i].eph != NULL)
+
 						free(pony.bus.gnss->gps->sat[i].eph);
 
+
 				free(pony.bus.gnss->gps->sat);
+
 			}
+
 			free(pony.bus.gnss->gps);
+
 		}
+
 		free(pony.bus.gnss);
+
 	}
 
