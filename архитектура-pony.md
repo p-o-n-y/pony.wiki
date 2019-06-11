@@ -19,6 +19,8 @@ typedef struct
 
 pony_bus - структура, описывающая шину данных
 
+Шаблон:
+
 #define pony_bus_version число     //номер версии шины
 
 typedef struct                 //шина
@@ -37,8 +39,26 @@ typedef struct                 //шина
 
 } pony_bus;
 
+Пример:
+
+#define pony_bus_version 0      
+typedef struct                
+{
+	int ver;                   
+	int mode;                  
+
+	pony_imu* imu;
+	pony_gnss* gnss;
+
+	pony_data t;               
+
+	char* cfg;                
+	int cfglength;          
+} pony_bus;
 
 Структуры, группирующие данные:
+
+Шаблон:
 
 typedef struct              
 {
@@ -48,7 +68,27 @@ typedef struct
         //дополнительные части: структуры, группирующие данные и/или просто данные
 
 
-	char* wcfg;               //общая часть строки конфигурации
-	int wcfglength;           //длина общей части строки конфигурации
+	char* wcfg;               //общая часть строки конфигурации (для этой и вложенных структур)
+	int wcfglength;           //длина общей части строки конфигурации (для этой и вложенных структур)
+
+} pony_название;
+
+``char* wcfg; int wcfglength;``  не пишется, если нет вложенных структур в качестве дополнительных частей.
+
+Пример:
+
+typedef struct                 
+{
+	char* cfg;               
+	int cfglength;            
+
+	pony_gnss_gps* gps;
+	pony_gnss_glo* glo;
+
+	pony_time_epoch epoch;
+
+	char* wcfg;
+	int wcfglength;
 
 } pony_gnss;
+Навигационные данные:
