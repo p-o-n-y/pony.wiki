@@ -31,7 +31,6 @@ char pony_init(char* cfg)
 Шаблон обязательной части:
 
 
-
 	if (pony_locatecfggroup("название группы:", ссылка на подстроку конфигурации, длина подстроки конфигурации, &groupptr, &grouplen))
 	{
 		if ((подструктура на pony = (название типа структуры*)calloc(sizeof(название типа структуры), 1)) == NULL)
@@ -57,11 +56,71 @@ char pony_init(char* cfg)
 После строки ``подструктура на pony->cfglength = grouplen;`` пишется часть, зависящая от структуры pony.
 
 В нее могут входить собственные определения пользователя, а также обязаны входить выделения памяти указателям и проверка на успешность этого. При использовании ``setDASize`` нудно использовать конструкцию
+
 if (!(
-				   pony_setDASize(&(инициализируемый dataArray 1), 4)
-				&& pony_setDASize(&(инициализируемый dataArray 2), 4)
-				&& pony_setDASize(&(инициализируемый dataArray 3), 3)
+				   pony_setDASize(&(инициализируемый dataArray 1), необходимый размер)
+				&& pony_setDASize(&(инициализируемый dataArray 2), необходимый размер)
+				&& pony_setDASize(&(инициализируемый dataArray 3), необходимый размер)
 				))
 			{
 				return 0;
 			}
+
+Пример:
+
+if (!(
+				   pony_setDASize(&(pony.bus.gnss->gps->iono_a), 4)
+				&& pony_setDASize(&(pony.bus.gnss->gps->iono_b), 4)
+				&& pony_setDASize(&(pony.bus.gnss->gps->clock_corr), 3)
+				))
+			{
+				return 0;
+			}
+
+При самостоятельной инициализации необходимо использовать конструкцию 
+
+if ((указатель на массив = (название типа данных*)calloc(sizeof(название типа данных), размер массива)) == NULL)
+			{
+				return 0;
+			}
+
+
+Пример: 
+
+if ((pony.bus.gnss->gps->sat = (pony_gnss_sat*)calloc(sizeof(pony_gnss_sat), pony.bus.gnss->gps->max_sat_num)) == NULL)
+			{
+				return 0;
+			}
+
+Части pony могут быть вложены друг в друга, поэтому и инициализировать их надо поочередно.
+
+Пример:
+
+if (pony_locatecfggroup("gnss:", pony.cfg, pony.cfglength, &groupptr, &grouplen))
+	{
+		if ((pony.bus.gnss = (pony_gnss*)calloc(sizeof(pony_gnss), 1)) == NULL)
+		{
+			return 0;
+		}
+		pony.bus.gnss->cfg = groupptr;
+		pony.bus.gnss->cfglength = grouplen;
+
+
+		pony_locatecfggroup("", pony.bus.gnss->cfg, pony.bus.gnss->cfglength, &(pony.bus.gnss->wcfg), &(pony.bus.gnss->wcfglength));
+
+		if (pony_locatecfggroup("gps:", pony.bus.gnss->cfg, pony.bus.gnss->cfglength, &groupptr, &grouplen))
+		{
+			if ((pony.bus.gnss->gps = (pony_gnss_gps*)calloc(sizeof(pony_gnss_gps), 1)) == NULL)
+			{
+				return 0;
+			}
+			pony.bus.gnss->gps->cfg = groupptr;
+			pony.bus.gnss->gps->cfglength = grouplen;
+
+			pony.bus.gnss->gps->max_sat_num = gps_max_sat_number;
+			if ((pony.bus.gnss->gps->sat = (pony_gnss_sat*)calloc(sizeof(pony_gnss_sat), pony.bus.gnss->gps->max_sat_num)) == NULL)
+			{
+				return 0;
+			}
+                }
+}
