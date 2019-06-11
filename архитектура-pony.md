@@ -91,4 +91,21 @@ typedef struct
 	int wcfglength;
 
 } pony_gnss;
-Навигационные данные:
+
+
+Навигационные данные могут храниться в обычных числах и массивах, но при необходимости выполнения проверки на валидность данных нужно использовать pony_data или pony_dataArray.
+
+typedef struct                 
+{
+	double val;                // значение
+	unsigned char count;       // счетчик для проверки изменения данных
+	unsigned char valid;       // валидность
+} pony_data;
+
+typedef struct                
+{
+	double *val;               // значение
+	int count;                 // счетчик для проверки изменения данных
+	char valid;                // валидность
+	int arrsize;               // размер массива
+} pony_dataArray;
