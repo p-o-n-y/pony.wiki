@@ -1,6 +1,6 @@
 pony_struct - структура, имеющая один глобальный экземпляр - pony, который используется во всех функциях
 
-typedef struct
+``typedef struct``
 {
 
 	pony_bus bus;             //шина данных
@@ -15,7 +15,7 @@ typedef struct
 
 	int exitplnum;            //номер плагина, на котором bus.mode становится отрицательным
 
-} pony_struct;
+``} pony_struct;``
 
 
 pony_bus - структура, описывающая шину данных
