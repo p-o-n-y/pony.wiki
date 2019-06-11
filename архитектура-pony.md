@@ -17,25 +17,21 @@ typedef struct
 } pony_struct;
 
 
+pony_bus - структура, описывающая шину данных
 
-#define pony_bus_version 0     //âåðñèÿ øèíû 
+#define pony_bus_version число     //номер версии шины
 
-typedef struct                 //øèíà
+typedef struct                 //шина
 
 {
 
-	int ver;                   //âåðñèÿ øèíû, äëÿ èñïîëüçîâàíèÿ â runtime
+	int ver;                   // версия шины
 
-	int mode;                  //ðåæèì ðàáîòû: 0 èíèöèàëèçàöèÿ, >0 ðàáîòà, <0 çàâåðøåíèå
+	int mode;                  //значение bus.mode
 
-	pony_imu* imu;
+	char* cfg;                //общая строка конфигурации
 
-	pony_gnss* gnss;
-
-	pony_data t;               //âðåìÿ
-
-	char* cfg;                //êîíôèãóðàöèÿ
-
-	int cfglength;            //äëèíà ñòðîêè êîíôèãóðàöèè
+	int cfglength;            //длина общей строки конфигурации
 
 } pony_bus;
+
