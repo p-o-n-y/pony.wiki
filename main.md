@@ -11,7 +11,7 @@
 		&& pony_add_plugin(плагин4)
 		))
 	{
-		if (pony_init( "строка конфигурации" ));
+		if (pony_init( "строка конфигурации" ))
 		{
 			while (pony_step());
 		}
