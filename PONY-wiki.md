@@ -1,1 +1,9 @@
-Welcome to the pony wiki!
+PONY предусматривает создание глобальной структуры pony и состоит из:
+1. шины данных pony.bus
+2. плагинов, создаваемых пользователем
+3. основных функций:
+    - pony_addplugin
+    - pony_init
+    - pony_step
+    - pony_terminate
+4. стандартов разработки
