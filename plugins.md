@@ -1,11 +1,10 @@
 Стандарт плагина
 
 
-``void plugin(void)``
+``void plugin_name(void)``
 
 ``{``
 
-    //список используемых переменных;
 
     if (pony.bus.mode > 0)
 
