@@ -1,7 +1,20 @@
 This changelog is mostly useful for plugin developers, but still can be used by developers interacting directly with the library sourse code. For more detailed information about changes, see commit history.
+Features in the changelog are usually mentioned when they are considered to be working, though they still can have updates or changes.
 
 This page is currently being brought up to date
 
+
+# 12 Aug 2019
+Discontinuous enumeration of gnss modules is possible
+settings_cfg -> cfg_settings
+
+# 10 Aug 2019
+[More gps constants are available](https://github.com/p-o-n-y/pony/commit/64b76600960418da56cf52ee19a2ea85e60ff8c9) within pony_gps_const
+
+# 25 Jul 2019
+[Version increment](https://github.com/p-o-n-y/pony/commit/1d0f76874daeeb3b626a71edcc493ca18b5595f3) - pony_bus_version is 1.
+
+Having multiple gnss modules is now supported. 
 
 # 23 Jul 2019
 [Major update](https://github.com/p-o-n-y/pony/commit/7fe8de3995ac83ea5c2d560b8177ef90ae839a5d) 
