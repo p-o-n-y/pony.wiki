@@ -5,8 +5,9 @@ This page is currently being brought up to date
 
 
 # 12 Aug 2019
-Discontinuous enumeration of gnss modules is possible
-settings_cfg -> cfg_settings
+[Discontinuous enumeration of gnss modules is possible](https://github.com/p-o-n-y/pony/commit/78ed6df685e9df17efda88724e6610e91ee71932)
+
+In pony_gnss settings_cfg is renamed to cfg_settings
 
 # 10 Aug 2019
 [More gps constants are available](https://github.com/p-o-n-y/pony/commit/64b76600960418da56cf52ee19a2ea85e60ff8c9) within pony_gps_const
