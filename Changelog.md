@@ -4,7 +4,23 @@ Features in the changelog are usually mentioned when they are considered to be w
 This page is currently being brought up to date
 
 
-# 
+# 17 Aug 2019
+
+### [25ae72a](https://github.com/p-o-n-y/pony/commit/25ae72a1b9dcee61b419149c98dd985f819e525f)
+
+fixed upper-triangular matrix multiplication???
+changed name
+parameters need explanation
+
+# 15 Aug 2019
+
+### [9e30cff](https://github.com/p-o-n-y/pony/commit/9e30cff1bbee029efde4b4ebf5c565ddf260876e)
+
+New linear algebra function added (upper-triangular matrix inversion)
+
+### [5e1f42c](https://github.com/p-o-n-y/pony/commit/5e1f42cfca12e7e569f1d91a0a30faa5298be4aa)
+
+srotingoutwhatexactlytowritebecausethemergingconflictdidnthelp
 
 # 12 Aug 2019
 
