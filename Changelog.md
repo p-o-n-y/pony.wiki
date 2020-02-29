@@ -4,13 +4,17 @@ Features in the changelog are usually mentioned when they are considered to be w
 This page is currently being brought up to date
 
 
+# 19 Aug 2019
+
+### [07966e0](https://github.com/p-o-n-y/pony/commit/07966e08a9849d8b081586f01975043e6042f290)
+
+Added more matrix operations
+
 # 17 Aug 2019
 
 ### [25ae72a](https://github.com/p-o-n-y/pony/commit/25ae72a1b9dcee61b419149c98dd985f819e525f)
 
-fixed upper-triangular matrix multiplication???
-changed name
-parameters need explanation
+Fixed upper-triangular matrix multiplication, changed name from pony_linal_u_mul_v to pony_linal_u_mul
 
 # 15 Aug 2019
 
@@ -20,7 +24,7 @@ New linear algebra function added (upper-triangular matrix inversion)
 
 ### [5e1f42c](https://github.com/p-o-n-y/pony/commit/5e1f42cfca12e7e569f1d91a0a30faa5298be4aa)
 
-srotingoutwhatexactlytowritebecausethemergingconflictdidnthelp
+Singular matrices are now allowed in Cholesky factorization
 
 # 12 Aug 2019
 
