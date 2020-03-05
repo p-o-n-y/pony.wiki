@@ -5,6 +5,20 @@ This page is currently being brought up to date
 
 
 
+# 31 Aug 2019
+
+### [c409fbf](https://github.com/p-o-n-y/pony/commit/c409fbf1eb9a39e24c30454607c2382a98bea142)
+
+Fixed leap_sec and leap_sec_valid in gnss being uninitialized
+
+
+# 28 Aug 2019
+
+### [1b328c8](https://github.com/p-o-n-y/pony/commit/1b328c8c4db95a741fe7ab6c7c246cbcf54b201f)
+
+Glonass is now functional like gps, ignore "(not supported yet)"
+
+
 # 26 Aug 2019 
 
 ### [140b7ac](https://github.com/p-o-n-y/pony/commit/140b7ac14a87fd43d185cad4b7773cb8312b2de9)
