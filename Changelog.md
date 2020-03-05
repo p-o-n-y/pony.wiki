@@ -4,17 +4,40 @@ Features in the changelog are usually mentioned when they are considered to be w
 This page is currently being brought up to date
 
 
+
+# 26 Aug 2019 
+
+### [140b7ac](https://github.com/p-o-n-y/pony/commit/140b7ac14a87fd43d185cad4b7773cb8312b2de9)
+
+Added glonass constants
+
+
+# 25 Aug 2019
+
+### [c1b18a0](https://github.com/p-o-n-y/pony/commit/c1b18a07a583254b2ddf19977df9e0c6008da2e7)
+	
+Variables leap_sec and leap_sec_valid moved from pony_gnss_gps and pony_gnss_glo to pony_gnss (are now shared, so only one of each now exists) (glonass is still not fully supported)
+
+
+# 24 Aug 2019
+
+### [69e6bb0](https://github.com/p-o-n-y/pony/commit/69e6bb0ff8d4dc4f8d3630a7ff4fd2c4b93da4e8)
+Version increment - pony_bus_version is 2.
+
+
 # 19 Aug 2019
 
 ### [07966e0](https://github.com/p-o-n-y/pony/commit/07966e08a9849d8b081586f01975043e6042f290)
 
 Added more matrix operations
 
+
 # 17 Aug 2019
 
 ### [25ae72a](https://github.com/p-o-n-y/pony/commit/25ae72a1b9dcee61b419149c98dd985f819e525f)
 
 Fixed upper-triangular matrix multiplication, changed name from pony_linal_u_mul_v to pony_linal_u_mul
+
 
 # 15 Aug 2019
 
@@ -26,14 +49,13 @@ New linear algebra function added (upper-triangular matrix inversion)
 
 Singular matrices are now allowed in Cholesky factorization
 
+
 # 12 Aug 2019
 
 ### [76db9de](https://github.com/p-o-n-y/pony/commit/76db9de2b8f1cf82c7d675922b639370311912c8)
 New linear algebra function added (upper-triangular Cholesky factorization)
 
-double code_sigma;	// pseudorange measurement rmsdev (sigma), meters
-double phase_sigma;	// carrier phase measurement rmsdev (sigma), cycles
-} pony_gnss_settings; 
+Added code_sigma (pseudorange measurement rmsdev (sigma), meters) and phase_sigma (carrier phase measurement rmsdev (sigma), cycles) variables to pony_gnss_settings 
 
 ### [c6422c6](https://github.com/p-o-n-y/pony/commit/c6422c6565137027dbb8805284d18fe19e3a565e)
 Linear algebra functions are now accessible without #define PONY_LINAL
@@ -42,9 +64,11 @@ Linear algebra functions are now accessible without #define PONY_LINAL
 Discontinuous enumeration of gnss modules is possible
 In pony_gnss settings_cfg is renamed to cfg_settings
 
+
 # 10 Aug 2019
 ### [64b7660](https://github.com/p-o-n-y/pony/commit/64b76600960418da56cf52ee19a2ea85e60ff8c9)
 More gps constants are available within pony_gps_const
+
 
 # 25 Jul 2019
 ### [1d0f768](https://github.com/p-o-n-y/pony/commit/1d0f76874daeeb3b626a71edcc493ca18b5595f3)
@@ -52,12 +76,14 @@ Version increment - pony_bus_version is 1.
 
 Having multiple gnss modules is now supported. 
 
+
 # 23 Jul 2019
 ### [7fe8de3](https://github.com/p-o-n-y/pony/commit/7fe8de3995ac83ea5c2d560b8177ef90ae839a5d) 
 Major update
 
 Contents of pony have been almost completely overhauled (though same ideas apply), so rearrange access to the bus. Also the core functions are now structure members, so calls to them are also different. Built-in configuration entries parsing functions (more specifically, the ones used in plugins) have been removed, so now you can define your own (However, an analoge for them has been reintroduced in [d63d778](https://github.com/p-o-n-y/pony/commit/d63d77843c15498c40b1659c65e0dfa1243fc149) (15 Jan 2020)). 
 Certain linear algebra functions are now available, #define PONY_LINAL to use them in this version (#define PONY_LINAL is removed in [c6422c6](https://github.com/p-o-n-y/pony/commit/c6422c6565137027dbb8805284d18fe19e3a565e) (12 Aug 2019), functions are accessible without this definition).
+
 
 # 16 Jul 2019
 ### [6d5d902](https://github.com/p-o-n-y/pony/commit/6d5d9026f76096829895df8d2ba00c0d0a386332)
