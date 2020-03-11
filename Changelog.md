@@ -30,7 +30,7 @@ Added glonass constants
 
 ### [c1b18a0](https://github.com/p-o-n-y/pony/commit/c1b18a07a583254b2ddf19977df9e0c6008da2e7)
 	
-Variables leap_sec and leap_sec_valid moved from pony_gnss_gps and pony_gnss_glo to pony_gnss (are now shared, so only one of each now exists) (glonass is still not fully supported)
+Variables leap_sec and leap_sec_valid, previously existing in both pony_gnss_gps and pony_gnss_glo, were moved to pony_gnss (are now shared, so only one of each now exists) (glonass is still not fully supported)
 
 
 # 24 Aug 2019
