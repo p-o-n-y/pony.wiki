@@ -5,6 +5,14 @@ This page is currently being brought up to date
 
 
 
+# 1 Sep 2019
+
+### [edc4976](https://github.com/p-o-n-y/pony/commit/edc497626a62a0b4c2cc24ae024449f8e6bf5d70)
+
+Added ant_pos (antenna position) in gnss_settings
+
+New linear algebra function added (matrix multiplication with the second argument transposed)
+
 # 31 Aug 2019
 
 ### [c409fbf](https://github.com/p-o-n-y/pony/commit/c409fbf1eb9a39e24c30454607c2382a98bea142)
