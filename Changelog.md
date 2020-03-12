@@ -5,6 +5,13 @@ This page is currently being brought up to date
 
 
 
+# 25 Oct 2019
+
+### [e24e0c5](https://github.com/p-o-n-y/pony/commit/e24e0c511a6508e361099e3e6feae94d40a5aae0)
+
+Fixed dt_valid (clock error validity flag) in pony_sol from being double to being char
+
+
 # 1 Sep 2019
 
 ### [edc4976](https://github.com/p-o-n-y/pony/commit/edc497626a62a0b4c2cc24ae024449f8e6bf5d70)
@@ -12,6 +19,7 @@ This page is currently being brought up to date
 Added ant_pos (antenna position) in gnss_settings
 
 New linear algebra function added (matrix multiplication with the second argument transposed)
+
 
 # 31 Aug 2019
 
