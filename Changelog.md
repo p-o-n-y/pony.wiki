@@ -1,10 +1,51 @@
 This changelog is mostly useful for plugin developers, but still can be used by developers interacting directly with the library sourse code. For more detailed information about changes, see commit history.
-Features in the changelog are usually mentioned when they are considered to be working, though they still can have updates or changes.
+Features in the changelog are usually mentioned when they are considered to be working, though they still can have bug fixes, updates or changes.
 
 This page is currently being brought up to date
 
 
 
+
+
+# 17 Jan 2020
+
+### [eba020d](https://github.com/p-o-n-y/pony/commit/eba020ddac0e3e7f6873f3054b20a468450458e5)
+
+Added inertial navigation constants
+
+
+# 15 Jan 2020
+
+### [d63d778](https://github.com/p-o-n-y/pony/commit/d63d77843c15498c40b1659c65e0dfa1243fc149)
+
+Version increment - pony_bus_version is 3.
+
+Added pony_locate_token() function (more detailed information here will be available later)
+
+
+# 13 Jan 2020
+
+### [b22a02c](https://github.com/p-o-n-y/pony/commit/b22a02c2c05fab790a45f20246a17bf621833306)
+
+Added current_plugin_id (index of the plugin currently being executed in the plugin list) to pony_core
+
+
+# 27 Nov 2019
+
+### [bad5977](https://github.com/p-o-n-y/pony/commit/bad5977e73c9389e520d2c4577903fb84f49c5e8)
+
+Fixed a memory leak in cases when realloc() returns NULL in pony_add_plugin
+
+
+# 19 Nov 2019
+
+### [a8d3b39](https://github.com/p-o-n-y/pony/commit/a8d3b391e0790acbbcccbe813aeb1e9c1f108484)
+
+Multithreaded applications are now possible (see Multithreaded applications (link will be added later))
+
+### [e865a8d](https://github.com/p-o-n-y/pony/commit/e865a8df7ab5456525f6c971a7c20efb953ce77f)
+
+Added ant_pos_tol (antenna position tolerance) and leap_sec_def (default leap seconds) to pony_gnss_settings
 
 
 # 25 Oct 2019
@@ -18,7 +59,7 @@ Fixed dt_valid (clock error validity flag) in pony_sol from being double to bein
 
 ### [edc4976](https://github.com/p-o-n-y/pony/commit/edc497626a62a0b4c2cc24ae024449f8e6bf5d70)
 
-Added ant_pos (antenna position) in gnss_settings
+Added ant_pos (antenna position) to pony_gnss_settings
 
 New linear algebra function added (matrix multiplication with the second argument transposed)
 
@@ -27,7 +68,7 @@ New linear algebra function added (matrix multiplication with the second argumen
 
 ### [c409fbf](https://github.com/p-o-n-y/pony/commit/c409fbf1eb9a39e24c30454607c2382a98bea142)
 
-Fixed leap_sec and leap_sec_valid in gnss being uninitialized
+Fixed leap_sec and leap_sec_valid in pony_gnss being uninitialized
 
 
 # 28 Aug 2019
@@ -87,7 +128,7 @@ Singular matrices are now allowed in Cholesky factorization
 ### [76db9de](https://github.com/p-o-n-y/pony/commit/76db9de2b8f1cf82c7d675922b639370311912c8)
 New linear algebra function added (upper-triangular Cholesky factorization)
 
-Added code_sigma (pseudorange measurement rmsdev (sigma), meters) and phase_sigma (carrier phase measurement rmsdev (sigma), cycles) variables to pony_gnss_settings 
+Added code_sigma (pseudorange measurement rmsdev (sigma), meters) and phase_sigma (carrier phase measurement rmsdev (sigma), cycles) to pony_gnss_settings 
 
 ### [c6422c6](https://github.com/p-o-n-y/pony/commit/c6422c6565137027dbb8805284d18fe19e3a565e)
 Linear algebra functions are now accessible without #define PONY_LINAL
