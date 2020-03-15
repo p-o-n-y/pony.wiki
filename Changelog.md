@@ -7,6 +7,15 @@ This page is currently being brought up to date
 
 
 
+# 20 Jan 2020
+
+### [4c87ca7](https://github.com/p-o-n-y/pony/commit/4c87ca7ae8a2a9cf0109f1a662c4710994f2285b)
+
+Added pony_gnss_const structure to pony_bus. pony_gps_const, pony_glo_const, pony_gal_const and pony_bds_const instances are now members only in pony_gnss_const structure, and pi, c,	sec_in_w and sec_in_d have been moved out of them to pony_gnss_const.
+
+Added pony_time_days_between_dates() function
+
+
 # 17 Jan 2020
 
 ### [eba020d](https://github.com/p-o-n-y/pony/commit/eba020ddac0e3e7f6873f3054b20a468450458e5)
