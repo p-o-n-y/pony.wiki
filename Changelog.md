@@ -7,6 +7,13 @@ This page is currently being brought up to date
 
 
 
+# 21 Jan 2020
+
+### [c6f8fa3](https://github.com/p-o-n-y/pony/commit/c6f8fa3feffa6b3c9cf3d3b80454b4499bf0944b)
+
+Added pony_plugin structure, plugins are now of type pony_plugin. This did not influence the host side, unless pony.core.plugins is accessed directly.
+
+
 # 20 Jan 2020
 
 ### [4c87ca7](https://github.com/p-o-n-y/pony/commit/4c87ca7ae8a2a9cf0109f1a662c4710994f2285b)
