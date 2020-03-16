@@ -163,8 +163,8 @@ Having multiple gnss modules is now supported.
 ### [7fe8de3](https://github.com/p-o-n-y/pony/commit/7fe8de3995ac83ea5c2d560b8177ef90ae839a5d) 
 Major update
 
-Contents of pony have been almost completely overhauled (though same ideas apply), so rearrange access to the bus. Also the core functions are now structure members, so calls to them are also different. Built-in configuration entries parsing functions (more specifically, the ones used in plugins) have been removed, so now you can define your own (However, an analoge for them has been reintroduced in [d63d778](https://github.com/p-o-n-y/pony/commit/d63d77843c15498c40b1659c65e0dfa1243fc149) (15 Jan 2020)). 
-Certain linear algebra functions are now available, #define PONY_LINAL to use them in this version (#define PONY_LINAL is removed in [c6422c6](https://github.com/p-o-n-y/pony/commit/c6422c6565137027dbb8805284d18fe19e3a565e) (12 Aug 2019), functions are accessible without this definition).
+Contents of pony have been almost completely overhauled (though same ideas apply), so rearrange access to the bus. Also the core functions are now structure members, so calls to them are also different. Built-in configuration entries parsing functions (more specifically, the ones used in plugins) have been removed, so now you can define your own (However, an analoge for them has been reintroduced in [d63d778](https://github.com/p-o-n-y/pony/wiki/Changelog#d63d778) (15 Jan 2020)). 
+Certain linear algebra functions are now available, #define PONY_LINAL to use them in this version (#define PONY_LINAL is removed in [c6422c6](https://github.com/p-o-n-y/pony/wiki/Changelog#c6422c6) (12 Aug 2019), functions are accessible without this definition).
 
 
 # 16 Jul 2019
