@@ -7,7 +7,22 @@ This page is currently being brought up to date
 
 
 
+# 30 Jan 2020
+
+### [e0b73f5](https://github.com/p-o-n-y/pony/commit/e0b73f5af3f5da920a4ff63c67e79b423ed8c009)
+
+Added W[3] (angular velocity of the local level reference frame), W_valid (validity flag of W), g[3] (current gravity acceleration vector) and g_valid (validity flag of g) to pony_imu
+
+Removed fg4 from pony_imu_const
+
+
 # 29 Jan 2020
+
+### [4a24979](https://github.com/p-o-n-y/pony/commit/4a24979b59aeb9dbf144029690311b048eaa16e9)
+
+Scheduled pluging are now also called during initialisation
+
+Not all the mechanics mentioned in [8b668fa](https://github.com/p-o-n-y/pony/wiki/Changelog#8b668fa) and [367319a](https://github.com/p-o-n-y/pony/wiki/Changelog#367319a) have been fixed yet
 
 ### [999ecee](https://github.com/p-o-n-y/pony/commit/999ecee35acaa33afbd4493a3b9b4ac97b707f45)
 
