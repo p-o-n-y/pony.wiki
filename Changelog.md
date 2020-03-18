@@ -7,6 +7,29 @@ This page is currently being brought up to date
 
 
 
+# 29 Jan 2020
+
+### [999ecee](https://github.com/p-o-n-y/pony/commit/999ecee35acaa33afbd4493a3b9b4ac97b707f45)
+
+Added rad2deg (180/pi) to pony_imu_const
+
+In pony_imu_const increased precision of pi to quad
+
+
+# 27 Jan 2020
+
+### [300d405](https://github.com/p-o-n-y/pony/commit/300d4059fb6b2917b529451202f309749fadab09)
+
+Added x_cov (coordinate RMS deviation estimate) and v_cov (velocity RMS deviation estimate) to pony_sol
+
+
+# 23 Jan 2020
+
+### [6a80209](https://github.com/p-o-n-y/pony/commit/6a80209d739c85aedd08142427f86d67c1075958)
+
+Added pony_linal_vnorm() and pony_linal_cross3x1() functions
+
+
 # 22 Jan 2020
 
 ### [367319a](https://github.com/p-o-n-y/pony/commit/367319a035d774b80c52f17ac45c78545301d05e)
