@@ -7,11 +7,20 @@ This page is currently being brought up to date
 
 
 
+# 22 Jan 2020
+
+### [367319a](https://github.com/p-o-n-y/pony/commit/367319a035d774b80c52f17ac45c78545301d05e)
+
+Added pony_reschedule_plugin(), pony_suspend_plugin(), and pony_resume_plugin() functions. They technically work, but have some unobvious/unintended mechanics, which are being fixed. A wiki page will be linked soon
+
+
 # 21 Jan 2020
 
-### [c6f8fa3](https://github.com/p-o-n-y/pony/commit/c6f8fa3feffa6b3c9cf3d3b80454b4499bf0944b)
+### [8b668fa](https://github.com/p-o-n-y/pony/commit/8b668fa565e06d6bea11d76dc732ecb8265d01c2)
 
 Added pony_plugin structure, plugins are now of type pony_plugin. This did not influence the host side, unless pony.core.plugins is accessed directly.
+
+Added pony_remove_plugin(), pony_replace_plugin() and pony_schedule_plugin() functions. They technically work, but have some unobvious/unintended mechanics, which are being fixed (except for pony_replace_plugin(), which works perfectly fine). A wiki page will be linked soon
 
 
 # 20 Jan 2020
