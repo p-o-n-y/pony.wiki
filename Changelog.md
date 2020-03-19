@@ -1,5 +1,6 @@
 This changelog is mostly useful for plugin developers, but still can be used by developers interacting directly with the library sourse code. For more detailed information about changes, see commit history.
-Features in the changelog are usually mentioned when they are considered to be working, though they still can have bug fixes, updates or changes.
+Features in the changelog are usually mentioned when they are considered to be working, though they still can have bug fixes, updates or changes.  
+Commits are mentioned in reverse chronological order.
 
 This page is currently being brought up to date
 
