@@ -8,6 +8,33 @@ This page is currently being brought up to date
 
 
 
+# 4 Mar 2020
+
+### [62577af](https://github.com/p-o-n-y/pony/commit/62577af4f20e381cbc403731a8b2613369a52600)
+
+Added pony_linal_mmul1T() (matrix multiplication with the first argument transposed) function
+
+
+# 28 Feb 2020
+
+### [2e12c05](https://github.com/p-o-n-y/pony/commit/2e12c05debbe03e7ad42fbc93cebe9d0835f2842)
+
+Added t (time of the last measurement) to pony_imu
+
+Added pony_linal_qmul() (quaternion multiplication) function
+
+
+# 18 Feb 2020
+
+### [f9d536c](https://github.com/p-o-n-y/pony/commit/f9d536c1ce7a9f61d8e5af74637abb79cf73cd9d)
+
+Version increment - pony_bus_version is 4.
+
+pony_bus renamed to pony_struct, pony is now a pointer to pony_struct (technocally, pony_bus is now an instance of pony_struct, and pony is pointing to pony_bus. However, pony_bus is not accessible outside of the library). This was done in order to allow processing multiple instances of pony_struct.
+
+In your projects, change pony.[...] to pony->[...]
+
+
 # 30 Jan 2020
 
 ### [e0b73f5](https://github.com/p-o-n-y/pony/commit/e0b73f5af3f5da920a4ff63c67e79b423ed8c009)
