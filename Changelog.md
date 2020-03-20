@@ -121,6 +121,20 @@ Added pony_locate_token() function (more detailed information here will be avail
 Added current_plugin_id (index of the plugin currently being executed in the plugin list) to pony_core
 
 
+# 19 Dec 2019
+
+### [5baff31](https://github.com/p-o-n-y/pony/commit/5baff318a06f70ab9265b4ff1ffcc9fc5e517ddb)
+
+Beidou is now functional like gps, glonass and galileo
+
+
+# 29 Nov 2019
+
+### [e81e758](https://github.com/p-o-n-y/pony/commit/e81e75820b4e4b2fee6c8f865a93d81ddf9e8fa7)
+
+Galileo is now functional like gps and glonass
+
+
 # 27 Nov 2019
 
 ### [bad5977](https://github.com/p-o-n-y/pony/commit/bad5977e73c9389e520d2c4577903fb84f49c5e8)
