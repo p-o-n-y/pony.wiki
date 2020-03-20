@@ -100,7 +100,7 @@ Added pony_time_days_between_dates() function
 
 ### [eba020d](https://github.com/p-o-n-y/pony/commit/eba020ddac0e3e7f6873f3054b20a468450458e5)
 
-Added inertial navigation constants
+Added pony_imu_const (inertial navigation constants) structure (see structure contents in [code](https://github.com/p-o-n-y/pony/blob/eba020ddac0e3e7f6873f3054b20a468450458e5/pony.h#L47-L58))
 
 
 # 15 Jan 2020
@@ -144,7 +144,7 @@ Fixed a memory leak in cases when realloc() returns NULL in pony_add_plugin
 
 ### [a8d3b39](https://github.com/p-o-n-y/pony/commit/a8d3b391e0790acbbcccbe813aeb1e9c1f108484)
 
-Multithreaded applications are now possible (see Multithreaded applications (link will be added later))
+Multithreaded applications are now possible (see [Multithreaded applications](https://github.com/p-o-n-y/pony/wiki/Multithreaded-applications))
 
 ### [e865a8d](https://github.com/p-o-n-y/pony/commit/e865a8df7ab5456525f6c971a7c20efb953ce77f)
 
@@ -185,7 +185,7 @@ Glonass is now functional like gps, ignore "(not supported yet)"
 
 ### [140b7ac](https://github.com/p-o-n-y/pony/commit/140b7ac14a87fd43d185cad4b7773cb8312b2de9)
 
-Added glonass constants
+Added pony_glo_const (glonass constants) structure (see structure contents in [code](https://github.com/p-o-n-y/pony/blob/140b7ac14a87fd43d185cad4b7773cb8312b2de9/pony.h#L104-L116))
 
 
 # 25 Aug 2019
@@ -237,13 +237,14 @@ Added code_sigma (pseudorange measurement rmsdev (sigma), meters) and phase_sigm
 Linear algebra functions are now accessible without #define PONY_LINAL
 
 ### [78ed6df](https://github.com/p-o-n-y/pony/commit/78ed6df685e9df17efda88724e6610e91ee71932)
-Discontinuous enumeration of gnss modules is possible
-In pony_gnss settings_cfg is renamed to cfg_settings
+Discontinuous enumeration of gnss modules is now possible
+
+settings_cfg is renamed to cfg_settings in pony_gnss
 
 
 # 10 Aug 2019
 ### [64b7660](https://github.com/p-o-n-y/pony/commit/64b76600960418da56cf52ee19a2ea85e60ff8c9)
-More gps constants are available within pony_gps_const
+Added e2 (Earth ellipsoid first eccentricity squared), F1, L1 (nominal frequency and wavelength for L1 signal) and F2, L2 (nominal frequency and wavelength for L2 signal) to pony_gps_const
 
 
 # 25 Jul 2019
