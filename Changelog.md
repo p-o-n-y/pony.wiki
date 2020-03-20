@@ -13,6 +13,7 @@ Commits are mentioned in reverse chronological order.
 Added pony_linal_mmul1T() (matrix multiplication with the first argument transposed) function
 
 
+
 # 28 Feb 2020
 
 ### [2e12c05](https://github.com/p-o-n-y/pony/commit/2e12c05debbe03e7ad42fbc93cebe9d0835f2842)
@@ -20,6 +21,7 @@ Added pony_linal_mmul1T() (matrix multiplication with the first argument transpo
 Added t (time of the last measurement) to pony_imu
 
 Added pony_linal_qmul() (quaternion multiplication) function
+
 
 
 # 18 Feb 2020
@@ -33,6 +35,7 @@ pony_bus renamed to pony_struct, pony is now a pointer to pony_struct (technocal
 In your projects, change pony.[...] to pony->[...]
 
 
+
 # 30 Jan 2020
 
 ### [e0b73f5](https://github.com/p-o-n-y/pony/commit/e0b73f5af3f5da920a4ff63c67e79b423ed8c009)
@@ -40,6 +43,7 @@ In your projects, change pony.[...] to pony->[...]
 Added W[3] (angular velocity of the local level reference frame), W_valid (validity flag of W), g[3] (current gravity acceleration vector) and g_valid (validity flag of g) to pony_imu
 
 Removed fg4 from pony_imu_const
+
 
 
 # 29 Jan 2020
@@ -57,11 +61,13 @@ Added rad2deg (180/pi) to pony_imu_const
 In pony_imu_const increased precision of pi to quad
 
 
+
 # 27 Jan 2020
 
 ### [300d405](https://github.com/p-o-n-y/pony/commit/300d4059fb6b2917b529451202f309749fadab09)
 
 Added x_cov (coordinate RMS deviation estimate) and v_cov (velocity RMS deviation estimate) to pony_sol
+
 
 
 # 23 Jan 2020
@@ -71,11 +77,13 @@ Added x_cov (coordinate RMS deviation estimate) and v_cov (velocity RMS deviatio
 Added pony_linal_vnorm() and pony_linal_cross3x1() functions
 
 
+
 # 22 Jan 2020
 
 ### [367319a](https://github.com/p-o-n-y/pony/commit/367319a035d774b80c52f17ac45c78545301d05e)
 
 Added pony_reschedule_plugin(), pony_suspend_plugin(), and pony_resume_plugin() functions. They technically work, but have some unobvious/unintended mechanics, which are being fixed. A wiki page will be linked soon
+
 
 
 # 21 Jan 2020
@@ -87,6 +95,7 @@ Added pony_plugin structure, plugins are now of type pony_plugin. This did not i
 Added pony_remove_plugin(), pony_replace_plugin() and pony_schedule_plugin() functions. They technically work, but have some unobvious/unintended mechanics, which are being fixed (except for pony_replace_plugin(), which works perfectly fine). A wiki page will be linked soon
 
 
+
 # 20 Jan 2020
 
 ### [4c87ca7](https://github.com/p-o-n-y/pony/commit/4c87ca7ae8a2a9cf0109f1a662c4710994f2285b)
@@ -96,11 +105,13 @@ Added pony_gnss_const structure to pony_bus. pony_gps_const, pony_glo_const, pon
 Added pony_time_days_between_dates() function
 
 
+
 # 17 Jan 2020
 
 ### [eba020d](https://github.com/p-o-n-y/pony/commit/eba020ddac0e3e7f6873f3054b20a468450458e5)
 
 Added pony_imu_const (inertial navigation constants) structure (see structure contents in [code](https://github.com/p-o-n-y/pony/blob/eba020ddac0e3e7f6873f3054b20a468450458e5/pony.h#L47-L58))
+
 
 
 # 15 Jan 2020
@@ -112,11 +123,13 @@ Version increment - pony_bus_version is 3.
 Added pony_locate_token() function (more detailed information here will be available later)
 
 
+
 # 13 Jan 2020
 
 ### [b22a02c](https://github.com/p-o-n-y/pony/commit/b22a02c2c05fab790a45f20246a17bf621833306)
 
 Added current_plugin_id (index of the plugin currently being executed in the plugin list) to pony_core
+
 
 
 # 19 Dec 2019
@@ -126,6 +139,7 @@ Added current_plugin_id (index of the plugin currently being executed in the plu
 Beidou is now functional like gps, glonass and galileo
 
 
+
 # 29 Nov 2019
 
 ### [e81e758](https://github.com/p-o-n-y/pony/commit/e81e75820b4e4b2fee6c8f865a93d81ddf9e8fa7)
@@ -133,11 +147,13 @@ Beidou is now functional like gps, glonass and galileo
 Galileo is now functional like gps and glonass
 
 
+
 # 27 Nov 2019
 
 ### [bad5977](https://github.com/p-o-n-y/pony/commit/bad5977e73c9389e520d2c4577903fb84f49c5e8)
 
 Fixed a memory leak in cases when realloc() returns NULL in pony_add_plugin
+
 
 
 # 19 Nov 2019
@@ -151,11 +167,13 @@ Multithreaded applications are now possible (see [Multithreaded applications](ht
 Added ant_pos_tol (antenna position tolerance) and leap_sec_def (default leap seconds) to pony_gnss_settings
 
 
+
 # 25 Oct 2019
 
 ### [e24e0c5](https://github.com/p-o-n-y/pony/commit/e24e0c511a6508e361099e3e6feae94d40a5aae0)
 
 Fixed dt_valid (clock error validity flag) in pony_sol from being double to being char
+
 
 
 # 1 Sep 2019
@@ -164,7 +182,8 @@ Fixed dt_valid (clock error validity flag) in pony_sol from being double to bein
 
 Added ant_pos (antenna position) to pony_gnss_settings
 
-New linear algebra function added (matrix multiplication with the second argument transposed)
+Added pony_linal_mmul2T() (matrix multiplication with the second argument transposed) function
+
 
 
 # 31 Aug 2019
@@ -174,11 +193,13 @@ New linear algebra function added (matrix multiplication with the second argumen
 Fixed leap_sec and leap_sec_valid in pony_gnss being uninitialized
 
 
+
 # 28 Aug 2019
 
 ### [1b328c8](https://github.com/p-o-n-y/pony/commit/1b328c8c4db95a741fe7ab6c7c246cbcf54b201f)
 
 Glonass is now functional like gps, ignore "(not supported yet)"
+
 
 
 # 26 Aug 2019 
@@ -188,6 +209,7 @@ Glonass is now functional like gps, ignore "(not supported yet)"
 Added pony_glo_const (glonass constants) structure (see structure contents in [code](https://github.com/p-o-n-y/pony/blob/140b7ac14a87fd43d185cad4b7773cb8312b2de9/pony.h#L104-L116))
 
 
+
 # 25 Aug 2019
 
 ### [c1b18a0](https://github.com/p-o-n-y/pony/commit/c1b18a07a583254b2ddf19977df9e0c6008da2e7)
@@ -195,17 +217,21 @@ Added pony_glo_const (glonass constants) structure (see structure contents in [c
 Variables leap_sec and leap_sec_valid, previously existing in both pony_gnss_gps and pony_gnss_glo, were moved to pony_gnss (are now shared, so only one of each now exists) (glonass is still not fully supported)
 
 
+
 # 24 Aug 2019
 
 ### [69e6bb0](https://github.com/p-o-n-y/pony/commit/69e6bb0ff8d4dc4f8d3630a7ff4fd2c4b93da4e8)
+
 Version increment - pony_bus_version is 2.
+
 
 
 # 19 Aug 2019
 
 ### [07966e0](https://github.com/p-o-n-y/pony/commit/07966e08a9849d8b081586f01975043e6042f290)
 
-Added more matrix operations
+Added pony_linal_mmul() and pony_linal_uuT() functions
+
 
 
 # 17 Aug 2019
@@ -215,53 +241,70 @@ Added more matrix operations
 Fixed upper-triangular matrix multiplication, changed name from pony_linal_u_mul_v to pony_linal_u_mul
 
 
+
 # 15 Aug 2019
 
 ### [9e30cff](https://github.com/p-o-n-y/pony/commit/9e30cff1bbee029efde4b4ebf5c565ddf260876e)
 
-New linear algebra function added (upper-triangular matrix inversion)
+Added pony_linal_u_inv() (upper-triangular matrix inversion) function
 
 ### [5e1f42c](https://github.com/p-o-n-y/pony/commit/5e1f42cfca12e7e569f1d91a0a30faa5298be4aa)
 
-Singular matrices are now allowed in Cholesky factorization
+Singular matrices are now allowed in pony_linal_chol()
+
 
 
 # 12 Aug 2019
 
 ### [76db9de](https://github.com/p-o-n-y/pony/commit/76db9de2b8f1cf82c7d675922b639370311912c8)
-New linear algebra function added (upper-triangular Cholesky factorization)
+
+Added pony_linal_chol() (upper-triangular Cholesky factorization) function
 
 Added code_sigma (pseudorange measurement rmsdev (sigma), meters) and phase_sigma (carrier phase measurement rmsdev (sigma), cycles) to pony_gnss_settings 
 
 ### [c6422c6](https://github.com/p-o-n-y/pony/commit/c6422c6565137027dbb8805284d18fe19e3a565e)
+
 Linear algebra functions are now accessible without #define PONY_LINAL
 
 ### [78ed6df](https://github.com/p-o-n-y/pony/commit/78ed6df685e9df17efda88724e6610e91ee71932)
+
 Discontinuous enumeration of gnss modules is now possible
 
 settings_cfg is renamed to cfg_settings in pony_gnss
 
 
+
 # 10 Aug 2019
+
 ### [64b7660](https://github.com/p-o-n-y/pony/commit/64b76600960418da56cf52ee19a2ea85e60ff8c9)
+
 Added e2 (Earth ellipsoid first eccentricity squared), F1, L1 (nominal frequency and wavelength for L1 signal) and F2, L2 (nominal frequency and wavelength for L2 signal) to pony_gps_const
 
 
+
 # 25 Jul 2019
+
 ### [1d0f768](https://github.com/p-o-n-y/pony/commit/1d0f76874daeeb3b626a71edcc493ca18b5595f3)
+
 Version increment - pony_bus_version is 1.
 
-Having multiple gnss modules is now supported. 
+Having multiple gnss modules is now supported.
+
 
 
 # 23 Jul 2019
-### [7fe8de3](https://github.com/p-o-n-y/pony/commit/7fe8de3995ac83ea5c2d560b8177ef90ae839a5d) 
+
+### [7fe8de3](https://github.com/p-o-n-y/pony/commit/7fe8de3995ac83ea5c2d560b8177ef90ae839a5d)
+
 Major update
 
 Contents of pony have been almost completely overhauled (though same ideas apply), so rearrange access to the bus. Also the core functions are now structure members, so calls to them are also different. Built-in configuration entries parsing functions (more specifically, the ones used in plugins) have been removed, so now you can define your own (However, an analoge for them has been reintroduced in [d63d778](https://github.com/p-o-n-y/pony/wiki/Changelog#d63d778) (15 Jan 2020)). 
-Certain linear algebra functions are now available, #define PONY_LINAL to use them in this version (#define PONY_LINAL is removed in [c6422c6](https://github.com/p-o-n-y/pony/wiki/Changelog#c6422c6) (12 Aug 2019), functions are accessible without this definition).
+Certain [linear algebra functions](https://github.com/p-o-n-y/pony/blob/7fe8de3995ac83ea5c2d560b8177ef90ae839a5d/pony.h#L214-L224) are now available, #define PONY_LINAL to use them in this version (#define PONY_LINAL is removed in [c6422c6](https://github.com/p-o-n-y/pony/wiki/Changelog#c6422c6) (12 Aug 2019), functions are accessible without this definition).
+
 
 
 # 16 Jul 2019
+
 ### [6d5d902](https://github.com/p-o-n-y/pony/commit/6d5d9026f76096829895df8d2ba00c0d0a386332)
+
 First usable version of pony
