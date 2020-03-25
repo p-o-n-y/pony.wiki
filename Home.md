@@ -5,3 +5,5 @@ Ideally, this wiki should contain all the relevant information about this projec
 [Changelog](https://github.com/p-o-n-y/pony/wiki/Changelog)
 
 [Basics](https://github.com/p-o-n-y/pony/wiki/Basics)
+
+[Plugins and mode](https://github.com/p-o-n-y/pony/wiki/Plugins-and-mode)
