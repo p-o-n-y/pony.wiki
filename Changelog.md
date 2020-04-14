@@ -6,6 +6,26 @@ Commits are mentioned in reverse chronological order.
 
 
 
+# 5 Apr 2020
+
+### [e537972](https://github.com/p-o-n-y/pony/commit/e5379726211baddc76cf19f61f0df589133343da)
+
+Added pony_linal_mat2quat() (attitude matrix to quaternion conversion) function
+
+
+
+# 4 Apr 2020
+
+### [c93711f](https://github.com/p-o-n-y/pony/commit/c93711fb2f4728ba636578fccb785c0d97f42995)
+
+Slightly optimized pony_linal_kalman_update() function for sparse matrices
+
+### [eaa0f14](https://github.com/p-o-n-y/pony/commit/eaa0f145f3b54ebe209ce5b588d099ff5003824d)
+
+Slightly optimized pony_linal_kalman_update() function
+
+
+
 # 4 Mar 2020
 
 ### [62577af](https://github.com/p-o-n-y/pony/commit/62577af4f20e381cbc403731a8b2613369a52600)
