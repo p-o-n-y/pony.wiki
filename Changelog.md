@@ -258,7 +258,7 @@ Version increment - pony_bus_version is 2.
 
 ### [07966e0](https://github.com/p-o-n-y/pony/commit/07966e08a9849d8b081586f01975043e6042f290)
 
-Added pony_linal_mmul() and pony_linal_uuT() functions
+Added pony_linal_mmul() (matrix multiplication) and pony_linal_uuT() (square (with transposition) of upper-triangular matrix) functions
 
 
 
