@@ -8,6 +8,14 @@ Commits are mentioned in reverse chronological order.
 
 # 5 Apr 2020
 
+### [fd83842](https://github.com/p-o-n-y/pony/commit/fd83842e9b227c086327b1c62eea9c553be10700)
+
+Added pony_linal_rpy2mat() (roll-pitch-yaw to attitude matrix conversion) and pony_linal_mat2rpy() (attitude matrix to roll-pitch-yaw conversion) functions
+
+### [529b1e7](https://github.com/p-o-n-y/pony/commit/529b1e724ae9265c56451d2f95ecbc6c1fc01a11)
+
+Added pony_linal_quat2mat() (attitude quaternion to matrix conversion) function
+
 ### [e537972](https://github.com/p-o-n-y/pony/commit/e5379726211baddc76cf19f61f0df589133343da)
 
 Added pony_linal_mat2quat() (attitude matrix to quaternion conversion) function
