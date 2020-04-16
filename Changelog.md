@@ -6,6 +6,20 @@ Commits are mentioned in reverse chronological order.
 
 
 
+# 13 Apr 2020
+
+### [4dac39b](https://github.com/p-o-n-y/pony/commit/4dac39b04d2005a2c2fb4d4706dea911edf55ec1)
+
+Fixed a bug with failing to parse initialisation strings containing "}{"
+
+# 6 Apr 2020
+
+### [49dded0](https://github.com/p-o-n-y/pony/commit/49dded01f4cd7ef57367a5f97ae5a6ca45aeb22f)
+
+Fixed pony_linal_mat2quat() (attitude matrix to quaternion conversion) function
+
+
+
 # 5 Apr 2020
 
 ### [fd83842](https://github.com/p-o-n-y/pony/commit/fd83842e9b227c086327b1c62eea9c553be10700)
