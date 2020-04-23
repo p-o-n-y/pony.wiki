@@ -42,27 +42,3 @@ If you want to initialise a part, you should include its group - its name follow
 Each group can also have additional information - continuous block of text (not interrupted by inner groups). Additional information common for all pony is written outside any groups, and additional information for a group is written after ":" and before "}" of this group (again, separately from groups that are inside this one). For example, `"{imu: dt = 0.02} {gnss[0]: stl = 8 {gps:} } {gnss[1]: {gps: a = 1} stl = 10} {gnss[2]: {gps:} stl = 7, b = 9 {glo:}} outIndex = 301"`. Spaces, commas and non-printable charachters (such as '\n') are not considered additional information and are skipped over. For each piece of additional information, a bus part has a pointer to the character where the information starts and the length of the string until the group finishing, inner group starting or the end of the configuration string.
 
 The configuration string passed can be hardcoded or read from file, pony anyway stores a separate copy, so you can clear your copy after initialisation if you need to.
-
- 
-
-
-Стандартный вид функции main():
-
-``int main()``
-
-``{``
-
-	if ((
-		pony_add_plugin(плагин1)
-		&& pony_add_plugin(плагин2)
-		&& pony_add_plugin(плагин3)
-		&& pony_add_plugin(плагин4)
-		))
-	{
-		if (pony_init( "строка конфигурации" ))
-		{
-			while (pony_step());
-		}
-	}
-	return 0;
-``}``
