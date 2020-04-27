@@ -35,7 +35,7 @@ There are also advanced functions for managing plugins, which are covered [here]
 
 Configuration string determines which parts of the bus will have memory allocated for them. Right now, the tree of parts allocated depending on the configuration string looks like this:
 
-![parts allocated depending on confuguration string scheme](https://github.com/p-o-n-y/pony/blob/master/documentation_resources/cfg_allocatable_parts.png)
+![parts allocated depending on confuguration string scheme](https://github.com/p-o-n-y/documentation_resourses/blob/master/cfg_allocatable_parts.png)
 
 If you want to initialise a part, you should include its group - its name followed by a colon and surrounded by braces (`"{name:}"`) - in the configuration string (for instance, writing `"{imu:}"` would make imu structure allocated, `"{gnss:{gps:}}"` would allocate one gnss structure with a gps unit, and `"{imu:}{gnss:{gps:}{glo:}}"` would allocate an imu structure and one gnss structure with gps and glonass units). gnss can have up to 10 instances, to allocate just one use `"gnss"`, and to allocate multiple use `"gnss[i]"`, where i is an index from 0 to 9 (for example, `"{gnss[0]{gps:}}{gnss[2]{gps:}{glo:}}"`. This would allocate instances 0, 1 and 2, but only 0 and 2 would have cfg not equal to NULL, which means that a bus part is initialised and can be used).
 
